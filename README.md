@@ -16,3 +16,15 @@ Simulando uma loja online com diversas funcionalidades visuais, como:
 - _Laytou_ responsivo
 
 Sendo apenas a interface da loja.
+
+## Rodar o projeto
+
+Após realizar o clone do repositório, dentro da pasta **FRONTEND-METEORA**, abrir o terminal e rodar o comando: `npm install`, para instalar todas as dependências. Aguardar até que seja gerado a pasta _node_modules_. E rodar o comando: `npm run dev`. 
+
+Normalmente o local que irá aparecer é: http://localhost:5173/
+
+Basta abrir este endereço no navegador, para visualizar a página.
+
+**Homepage**
+
+![Home Page - Meteora](/src/img/homepage.gif)
